@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "name": "Peppered Goat Meat",
+        "description": "Tender goat meat slow-cooked in a rich blend of scotch bonnet peppers, onions, and aromatic spices.",
+        "price": 3500,
+        "category": "Starters",
+        "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "name": "Suya Skewers",
+        "description": "Classic Nigerian street suya made with premium beef, spiced with yaji and grilled to perfection.",
+        "price": 2800,
+        "category": "Starters",
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 3,
+        "name": "Fried Plantain & Dip",
+        "description": "Golden dodo (fried plantain) served with our signature pepper sauce for dipping.",
+        "price": 1500,
+        "category": "Starters",
+        "image": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 4,
+        "name": "Egusi Soup & Pounded Yam",
+        "description": "Rich melon seed soup cooked with assorted meat, stockfish, and fresh palm oil, served with silky pounded yam.",
+        "price": 5500,
+        "category": "Main Dishes",
+        "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80",
+        "featured": true
+    },
+    {
+        "id": 5,
+        "name": "Jollof Rice Special",
+        "description": "Party-style jollof rice cooked in a tomato base with a smoky 'Faaji' bottom, served with grilled chicken.",
+        "price": 4200,
+        "category": "Main Dishes",
+        "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&q=80",
+        "featured": true
+    },
+    {
+        "id": 6,
+        "name": "Ofe Onugbu (Bitter Leaf Soup)",
+        "description": "Traditional Igbo bitter leaf soup with ofe akwu (palm nut cream), assorted meat, and uziza leaves.",
+        "price": 5000,
+        "category": "Main Dishes",
+        "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 7,
+        "name": "Grilled Tilapia",
+        "description": "Whole tilapia marinated in Nigerian spices, grilled over charcoal and served with pepper sauce and fries.",
+        "price": 6500,
+        "category": "Main Dishes",
+        "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80",
+        "featured": true
+    },
+    {
+        "id": 8,
+        "name": "Chapman Cocktail",
+        "description": "Nigeria's favourite non-alcoholic cocktail — Fanta, Sprite, Grenadine, and fresh fruits over ice.",
+        "price": 1800,
+        "category": "Drinks",
+        "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 9,
+        "name": "Zobo Delight",
+        "description": "Chilled hibiscus drink infused with ginger, pineapple, and a touch of cloves. Naturally refreshing.",
+        "price": 1200,
+        "category": "Drinks",
+        "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 10,
+        "name": "Fresh Coconut Water",
+        "description": "Straight from the husk, served chilled. Pure, natural electrolytes the Lagos way.",
+        "price": 800,
+        "category": "Drinks",
+        "image": "https://images.unsplash.com/photo-1437915218776-67b33d454d9c?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 11,
+        "name": "Chin-Chin Parfait",
+        "description": "A creative Nigerian dessert — layers of crushed chin-chin, whipped cream, and caramel drizzle.",
+        "price": 2200,
+        "category": "Desserts",
+        "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80",
+        "featured": false
+    },
+    {
+        "id": 12,
+        "name": "Puff-Puff Ice Cream Sandwich",
+        "description": "Warm Nigerian puff-puff split open and filled with vanilla ice cream and chocolate sauce. A must-try.",
+        "price": 2500,
+        "category": "Desserts",
+        "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80",
+        "featured": false
+    }
+]
